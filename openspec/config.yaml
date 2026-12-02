@@ -1,0 +1,13 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Elixir, Phoenix LiveView, Ecto SQLite3, Tailwind v4.
+  Design: stussysenik/constrained-todo tokens, Scandinavian restraint, no daisyUI in app UI.
+  Product: NotebookLM-inspired local MVP - notebooks, sources, grounded chat stub, notes.
+  Verification: mix precommit.
+
+rules:
+  proposal:
+    - Include Non-goals and a visual verification note.
+  tasks:
+    - Break into small, verifiable implementation steps.
